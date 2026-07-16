@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelo 05 – Advocacia Elegante</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter',sans-serif; background:#f5e6d3; color:#2d1b1b; line-height:1.6; }
+    .container { max-width:1200px; margin:0 auto; padding:0 20px; }
+    .btn { display:inline-block; padding:14px 36px; border-radius:4px; text-decoration:none; font-weight:600; transition:0.3s; border:none; cursor:pointer; font-family:'Inter',sans-serif; }
+    .btn-primary { background:#722f37; color:#f5e6d3; }
+    .btn-primary:hover { background:#5a232a; }
+    .btn-outline { background:transparent; border:2px solid #722f37; color:#722f37; }
+    .btn-outline:hover { background:#722f37; color:#f5e6d3; }
+    header { background:#f5e6d3; padding:20px 0; border-bottom:3px solid #b8860b; position:sticky; top:0; z-index:100; }
+    .nav { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    .logo { font-family:'Cormorant Garamond',serif; font-size:2.2rem; font-weight:700; color:#722f37; }
+    .logo span { color:#b8860b; }
+    .menu { display:flex; gap:30px; list-style:none; }
+    .menu a { color:#722f37; text-decoration:none; font-weight:400; transition:0.3s; text-transform:uppercase; letter-spacing:1px; font-size:0.9rem; }
+    .menu a:hover { color:#b8860b; }
+    .hero { background:linear-gradient(rgba(114,47,55,0.85),rgba(114,47,55,0.9)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200') center/cover; color:#f5e6d3; padding:130px 0; text-align:center; }
+    .hero h1 { font-family:'Cormorant Garamond',serif; font-size:4rem; font-weight:700; }
+    .hero h1 span { color:#b8860b; }
+    .hero p { font-size:1.2rem; max-width:600px; margin:15px auto 30px; opacity:0.9; }
+    section { padding:80px 0; }
+    .section-title { text-align:center; font-family:'Cormorant Garamond',serif; font-size:2.8rem; font-weight:600; margin-bottom:10px; color:#722f37; }
+    .section-title::after { content:''; display:block; width:60px; height:3px; background:#b8860b; margin:10px auto; }
+    .section-sub { text-align:center; color:#6b4a4a; max-width:600px; margin:0 auto 50px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; }
+    .card { background:#fff; padding:30px; border-radius:6px; box-shadow:0 4px 20px rgba(0,0,0,0.04); border-left:4px solid #b8860b; transition:0.3s; }
+    .card:hover { transform:translateY(-4px); box-shadow:0 8px 30px rgba(0,0,0,0.08); }
+    .card i { font-size:2rem; color:#b8860b; margin-bottom:12px; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; background:#fff; padding:40px; border-radius:6px; box-shadow:0 4px 20px rgba(0,0,0,0.04); border-top:4px solid #b8860b; }
+    .form-group { margin-bottom:18px; }
+    .form-group label { display:block; font-weight:600; margin-bottom:4px; color:#722f37; }
+    .form-group input, .form-group textarea { width:100%; padding:12px; border:1px solid #e0d6c8; border-radius:4px; font-family:inherit; background:#fdfaf7; }
+    footer { background:#722f37; color:#e8d5c5; padding:50px 0 20px; border-top:3px solid #b8860b; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:30px; }
+    .footer-grid h4 { color:#f5e6d3; font-family:'Cormorant Garamond',serif; margin-bottom:15px; }
+    .footer-grid a { color:#e8d5c5; text-decoration:none; display:block; padding:4px 0; }
+    .footer-grid a:hover { color:#b8860b; }
+    .footer-bottom { text-align:center; padding-top:20px; border-top:1px solid #8a4a52; margin-top:30px; }
+    .whatsapp-float { position:fixed; bottom:25px; right:25px; background:#25d366; color:#fff; padding:14px 22px; border-radius:50px; text-decoration:none; font-weight:700; display:flex; align-items:center; gap:10px; box-shadow:0 4px 20px rgba(37,211,102,0.4); z-index:999; animation:pulse 2s infinite; }
+    @keyframes pulse { 0%{transform:scale(1);box-shadow:0 0 0 0 rgba(37,211,102,0.7)} 70%{transform:scale(1.03);box-shadow:0 0 0 10px rgba(37,211,102,0)} 100%{transform:scale(1);box-shadow:0 0 0 0 rgba(37,211,102,0)} }
+    @media(max-width:768px){ .menu{display:none;} .contact-grid{grid-template-columns:1fr;} .footer-grid{grid-template-columns:1fr;} .hero h1{font-size:2.8rem;} }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">[NOME DO<span>ESCRITÓRIO</span>]</div>
+    <ul class="menu">
+      <li><a href="#home">Início</a></li>
+      <li><a href="#areas">Áreas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <h1>Advocacia <span>com alma</span></h1>
+    <p>Defesa estratégica com mais de [ANO DE EXPERIÊNCIA] de experiência e compromisso com a justiça.</p>
+    <div>
+      <a href="https://wa.me/5551999883187" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Fale conosco</a>
+      <a href="#contato" class="btn btn-outline" style="margin-left:12px;border-color:#f5e6d3;color:#f5e6d3;">Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="container">
+    <h2 class="section-title">Nossas especialidades</h2>
+    <p class="section-sub">Atendimento personalizado e sigilo absoluto em todas as áreas.</p>
+    <div class="grid-2">
+      <div class="card"><i class="fas fa-gavel"></i><h3>Criminal</h3><p>Habeas corpus, flagrantes, crimes de trânsito.</p></div>
+      <div class="card"><i class="fas fa-briefcase"></i><h3>Trabalhista</h3><p>Reversão de justa causa, acidentes, assédio.</p></div>
+      <div class="card"><i class="fas fa-people-arrows"></i><h3>Família</h3><p>Divórcio, guarda, pensão, união estável.</p></div>
+      <div class="card"><i class="fas fa-scale-balanced"></i><h3>Consumidor</h3><p>Revisão de contratos, danos morais.</p></div>
+      <div class="card"><i class="fas fa-laptop-code"></i><h3>Digital</h3><p>Crimes virtuais, remoção de conteúdo, LGPD.</p></div>
+      <div class="card"><i class="fas fa-hand-holding-heart"></i><h3>Previdenciário</h3><p>Aposentadoria, pensão, benefícios.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" style="background:#faf5f0;">
+  <div class="container">
+    <h2 class="section-title">Fale conosco</h2>
+    <p class="section-sub">Estamos prontos para atender você com toda a atenção que merece.</p>
+    <div class="contact-grid">
+      <div>
+        <h3 style="margin-bottom:15px;color:#722f37;">Canais de atendimento</h3>
+        <p><i class="fab fa-whatsapp" style="color:#25d366;width:30px;"></i> <strong>(51) 99888-3187</strong></p>
+        <p><i class="fas fa-envelope" style="color:#722f37;width:30px;"></i> fabiowlademirrs@gmail.com</p>
+        <p><i class="fas fa-map-marker-alt" style="color:#722f37;width:30px;"></i> [CIDADE/REGIÃO]</p>
+        <div style="margin-top:20px;">
+          <a href="https://www.linkedin.com/in/fabiowlademir/" target="_blank" style="margin-right:15px;color:#722f37;"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="https://www.instagram.com/fabiowlademirrs" target="_blank" style="color:#722f37;"><i class="fab fa-instagram"></i> Instagram</a>
+        </div>
+      </div>
+      <form action="mailto:f2sites@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group"><label>Nome</label><input type="text" name="nome" required></div>
+        <div class="form-group"><label>E-mail</label><input type="email" name="email" required></div>
+        <div class="form-group"><label>Telefone</label><input type="tel" name="telefone"></div>
+        <div class="form-group"><label>Mensagem</label><textarea name="mensagem" required></textarea></div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Enviar</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>[NOME DO ESCRITÓRIO]</h4><p>Defesa especializada com mais de [ANO DE EXPERIÊNCIA] de atuação.</p></div>
+      <div><h4>Links</h4><a href="#home">Início</a><a href="#areas">Áreas</a><a href="#contato">Contato</a></div>
+      <div><h4>Tecnologia</h4><p>Fábio Wlademir – Consultor</p><a href="https://fabiowlademir.github.io/" target="_blank">Portfólio</a></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 [NOME DO ESCRITÓRIO]. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5551999883187" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i> Fale agora</a>
+
+</body>
+</html>
