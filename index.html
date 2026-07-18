@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fábio Wlademir | Sites para Advocacia – Modelos Premium</title>
-  <meta name="description" content="Especialista em sites para advogados e escritórios de advocacia. 9 modelos premium, responsivos, com SEO, LGPD e integração com WhatsApp. Transforme sua presença digital." />
-  <meta name="keywords" content="sites para advocacia, sites para advogados, desenvolvimento jurídico, templates advocacia, SEO jurídico, LGPD, consultor TI direito" />
+  <meta name="description" content="Especialista em sites para advogados e escritórios de advocacia. 9 modelos premium, responsivos, com SEO, LGPD, conformidade com a OAB (Provimento 205/2021) e integração com WhatsApp. Transforme sua presença digital." />
+  <meta name="keywords" content="sites para advocacia, sites para advogados, desenvolvimento jurídico, templates advocacia, SEO jurídico, LGPD, conformidade OAB, Provimento 205/2021, publicidade ética, consultor TI direito" />
   <link rel="canonical" href="https://fabiowlademir.github.io/sites-para-advocacia/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Fábio Wlademir | Sites para Advocacia – Modelos Premium" />
-  <meta property="og:description" content="9 modelos prontos para advogados e escritórios. Design moderno, foco em conversão e conformidade com a LGPD." />
+  <meta property="og:description" content="9 modelos prontos para advogados e escritórios. Design moderno, foco em conversão, conformidade com a LGPD e OAB." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://fabiowlademir.github.io/sites-para-advocacia/" />
   <meta property="og:image" content="https://fabiowlademir.github.io/assets/og-advocacia.jpg" />
@@ -188,6 +188,35 @@
       font-weight: 400;
     }
 
+    /* SELO OAB COMPLIANT NO CABEÇALHO (COM ESTRELA E CURSOR) */
+    .oab-badge-header {
+      background: #c5a880;
+      color: #0b251e;
+      font-size: 0.55rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 2px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+      border: 1px solid #b39369;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 0 0 0 rgba(197,168,128,0);
+    }
+    .oab-badge-header:hover {
+      background: #d4b894;
+      box-shadow: 0 0 12px rgba(197,168,128,0.4);
+      transform: scale(1.02);
+    }
+    .oab-badge-header .star {
+      font-size: 0.65rem;
+      line-height: 1;
+    }
+
     .nav-menu {
       display: flex;
       list-style: none;
@@ -254,6 +283,39 @@
       color: #cbd5e1;
       font-weight: 300;
     }
+
+    /* DESTAQUE OAB NO HERO */
+    .hero-oab-highlight {
+      display: inline-block;
+      background: rgba(197, 168, 128, 0.12);
+      border: 1px solid rgba(197, 168, 128, 0.3);
+      padding: 6px 18px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 20px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .hero-oab-highlight:hover {
+      background: rgba(197, 168, 128, 0.2);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .hero-oab-highlight .star {
+      font-size: 1rem;
+      margin-right: 6px;
+    }
+    .hero-oab-highlight a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .hero-oab-highlight a:hover {
+      color: #fff;
+    }
+
     .hero .badge {
       display: inline-block;
       background: rgba(197, 168, 128, 0.15);
@@ -415,6 +477,35 @@
     .diff-card p {
       font-size: 0.8rem;
       color: var(--gray-600);
+    }
+
+    /* ===== DESTAQUE DO CARD OAB (COM ID PARA ÂNCORA) ===== */
+    #oab-card {
+      border: 2px solid #c5a880;
+      background: linear-gradient(135deg, rgba(197,168,128,0.08), rgba(197,168,128,0.02));
+      box-shadow: 0 0 0 1px rgba(197,168,128,0.2), 0 8px 20px -8px rgba(197,168,128,0.3);
+      position: relative;
+      scroll-margin-top: 90px; /* Para compensar o header fixo */
+    }
+    #oab-card::after {
+      content: '⭐';
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      font-size: 1.2rem;
+      background: var(--white);
+      border-radius: 50%;
+      padding: 2px 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    #oab-card i {
+      color: #c5a880;
+      text-shadow: 0 0 12px rgba(197,168,128,0.3);
+    }
+    #oab-card:hover {
+      border-color: #b39369;
+      box-shadow: 0 0 0 2px rgba(197,168,128,0.3), 0 12px 30px -8px rgba(197,168,128,0.4);
+      transform: translateY(-6px);
     }
 
     /* ========== CARDS DOS MODELOS ========== */
@@ -632,6 +723,11 @@
       color: var(--accent);
       font-weight: 600;
     }
+    .footer-oab {
+      font-size: 0.75rem;
+      color: var(--accent);
+      margin-top: 12px;
+    }
 
     /* ========== WHATSAPP FLOAT ========== */
     .whatsapp-float {
@@ -754,6 +850,10 @@
       .whatsapp-float span {
         display: none;
       }
+      .hero-oab-highlight {
+        font-size: 0.7rem;
+        padding: 4px 12px;
+      }
     }
 
     @media (max-width: 480px) {
@@ -767,6 +867,10 @@
       .contact-form {
         padding: 20px;
       }
+      .oab-badge-header {
+        font-size: 0.45rem;
+        padding: 1px 8px;
+      }
     }
   </style>
 </head>
@@ -777,7 +881,13 @@
     <div class="container nav-container">
       <a href="#" class="logo">
         <span class="main">Fábio <span>Wlademir</span></span>
-        <span class="sub">Sites para Advocacia</span>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:2px;">
+          <span class="sub">Sites para Advocacia</span>
+          <!-- SELO COM ESTRELA E CLICK PARA ROLAR -->
+          <span class="oab-badge-header" onclick="scrollToOAB()" title="Clique para saber mais sobre conformidade com a OAB">
+            <span class="star">⭐</span> OAB Compliant
+          </span>
+        </div>
       </a>
 
       <input type="checkbox" id="menu-checkbox" />
@@ -799,8 +909,19 @@
   <section class="hero" id="home">
     <div class="container">
       <div class="badge"><i class="fas fa-gavel"></i> Especialista em Sites para Advocacia</div>
+
+      <!-- DESTAQUE OAB NO HERO COM ESTRELA E LINK -->
+      <div class="hero-oab-highlight" onclick="scrollToOAB()">
+        <span class="star">⭐</span>
+        Modelos em conformidade com o <strong>Provimento 205/2021</strong> da OAB — 
+        <a href="#oab-card" onclick="event.preventDefault(); scrollToOAB();">saiba mais sobre publicidade ética</a>
+      </div>
+
       <h1>Modelos premium que <span>convertem</span> e fortalecem sua marca</h1>
-      <p>9 templates modernos, responsivos e com foco em resultado. Escolha o seu e impulsione sua presença digital no mercado jurídico.</p>
+      <p>
+        9 templates modernos, responsivos e com foco em resultado. 
+        Escolha o seu e impulsione sua presença digital no mercado jurídico.
+      </p>
       <div class="cta-group">
         <a href="#modelos" class="btn btn-primary"><i class="fas fa-th-large"></i> Ver modelos</a>
         <a href="https://wa.me/5551998883187" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Falar com especialista</a>
@@ -813,11 +934,11 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-image">
-  <img src="https://fabiowlademir.github.io/direito-ao-esquecimento/fabio.jpg" 
-       alt="Fábio Wlademir - Consultor em Tecnologia e Estudante de Direito"
-       style="width:150px; height:150px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); margin-bottom:16px;" />
-  <h3>Fábio Wlademir</h3>
-  <p>Consultor em Tecnologia, IA e Soluções Web<br /><span style="color:var(--accent);font-weight:600;">+ Estudante de Direito – 4º Semestre</span></p>
+          <img src="https://fabiowlademir.github.io/direito-ao-esquecimento/fabio.jpg" 
+               alt="Fábio Wlademir - Consultor em Tecnologia e Estudante de Direito"
+               style="width:150px; height:150px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); margin-bottom:16px;" />
+          <h3>Fábio Wlademir</h3>
+          <p>Consultor em Tecnologia, IA e Soluções Web<br /><span style="color:var(--accent);font-weight:600;">+ Estudante de Direito – 4º Semestre</span></p>
           <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
             <span style="background:rgba(255,255,255,0.08);padding:2px 12px;border-radius:20px;font-size:0.7rem;border:1px solid rgba(255,255,255,0.06);">TI</span>
             <span style="background:rgba(255,255,255,0.08);padding:2px 12px;border-radius:20px;font-size:0.7rem;border:1px solid rgba(255,255,255,0.06);">Direito</span>
@@ -843,7 +964,7 @@
     </div>
   </section>
 
-  <!-- ===== DIFERENCIAIS ===== -->
+  <!-- ===== DIFERENCIAIS (COM CARD OAB IDENTIFICADO) ===== -->
   <section id="diferenciais">
     <div class="container">
       <h2 class="section-title">O que você leva além do site</h2>
@@ -852,6 +973,14 @@
       <div class="diffs-grid">
         <div class="diff-card"><i class="fas fa-landmark"></i><h4>Site Institucional</h4><p>Presença digital profissional e alinhada à sua marca.</p></div>
         <div class="diff-card"><i class="fas fa-shield-alt"></i><h4>LGPD</h4><p>Políticas de privacidade e conformidade com a lei.</p></div>
+        
+        <!-- CARD OAB COM ID PARA ÂNCORA -->
+        <div class="diff-card" id="oab-card">
+          <i class="fas fa-gavel"></i>
+          <h4>OAB Compliant</h4>
+          <p>Site alinhado ao Provimento 205/2021. Publicidade ética, informativa e sem riscos de representação no Tribunal de Ética.</p>
+        </div>
+
         <div class="diff-card"><i class="fas fa-search"></i><h4>SEO Jurídico</h4><p>Otimização específica para escritórios e áreas legais.</p></div>
         <div class="diff-card"><i class="fas fa-lock"></i><h4>Formulários Seguros</h4><p>Proteção de dados e criptografia nas comunicações.</p></div>
         <div class="diff-card"><i class="fab fa-whatsapp"></i><h4>WhatsApp Integration</h4><p>Botão de contato direto para atendimento rápido.</p></div>
@@ -874,132 +1003,129 @@
 
       <div class="models-grid">
 
-  <!-- 01 – Clássico -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site1.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Clássico</span>
-      <h3>Modelo 01</h3>
-      <div class="model-sub">Advocacia Clássica</div>
-      <div class="model-tags"><span>Azul marinho</span><span>Dourado</span><span>Confiável</span></div>
-    </div>
-    <div class="model-body">
-      <p>Layout tradicional com paleta sóbria. Ideal para escritórios que valorizam credibilidade e experiência.</p>
-      <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 01 – Clássico -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site1.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Clássico</span>
+            <h3>Modelo 01</h3>
+            <div class="model-sub">Advocacia Clássica</div>
+            <div class="model-tags"><span>Azul marinho</span><span>Dourado</span><span>Confiável</span></div>
+          </div>
+          <div class="model-body">
+            <p>Layout tradicional com paleta sóbria. Ideal para escritórios que valorizam credibilidade e experiência.</p>
+            <a href="site1.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 02 – Moderno -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site2.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Moderno</span>
-      <h3>Modelo 02</h3>
-      <div class="model-sub">Advocacia Moderna</div>
-      <div class="model-tags"><span>Preto</span><span>Vermelho</span><span>Minimalista</span></div>
-    </div>
-    <div class="model-body">
-      <p>Design clean com tipografia ousada. Perfeito para escritórios jovens e com identidade marcante.</p>
-      <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 02 – Moderno -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site2.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Moderno</span>
+            <h3>Modelo 02</h3>
+            <div class="model-sub">Advocacia Moderna</div>
+            <div class="model-tags"><span>Preto</span><span>Vermelho</span><span>Minimalista</span></div>
+          </div>
+          <div class="model-body">
+            <p>Design clean com tipografia ousada. Perfeito para escritórios jovens e com identidade marcante.</p>
+            <a href="site2.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 03 – Corporativo -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site3.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Corporativo</span>
-      <h3>Modelo 03</h3>
-      <div class="model-sub">Advocacia Corporativa</div>
-      <div class="model-tags"><span>Cinza</span><span>Azul petróleo</span><span>Sóbrio</span></div>
-    </div>
-    <div class="model-body">
-      <p>Visual institucional com foco em seriedade e confiança. Ideal para bancas e grandes escritórios.</p>
-      <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 03 – Corporativo -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site3.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Corporativo</span>
+            <h3>Modelo 03</h3>
+            <div class="model-sub">Advocacia Corporativa</div>
+            <div class="model-tags"><span>Cinza</span><span>Azul petróleo</span><span>Sóbrio</span></div>
+          </div>
+          <div class="model-body">
+            <p>Visual institucional com foco em seriedade e confiança. Ideal para bancas e grandes escritórios.</p>
+            <a href="site3.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 04 – Dinâmico -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site4.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Dinâmico</span>
-      <h3>Modelo 04</h3>
-      <div class="model-sub">Advocacia Dinâmica</div>
-      <div class="model-tags"><span>Laranja</span><span>Roxo</span><span>Gradiente</span></div>
-    </div>
-    <div class="model-body">
-      <p>Visual vibrante e moderno com gradientes. Atrai a atenção e transmite inovação e energia.</p>
-      <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 04 – Dinâmico -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site4.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Dinâmico</span>
+            <h3>Modelo 04</h3>
+            <div class="model-sub">Advocacia Dinâmica</div>
+            <div class="model-tags"><span>Laranja</span><span>Roxo</span><span>Gradiente</span></div>
+          </div>
+          <div class="model-body">
+            <p>Visual vibrante e moderno com gradientes. Atrai a atenção e transmite inovação e energia.</p>
+            <a href="site4.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 05 – Elegante -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site5.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Elegante</span>
-      <h3>Modelo 05</h3>
-      <div class="model-sub">Advocacia Elegante</div>
-      <div class="model-tags"><span>Vinho</span><span>Bege</span><span>Dourado</span></div>
-    </div>
-    <div class="model-body">
-      <p>Design sofisticado com fontes serifadas. Transmite luxo, tradição e atendimento premium.</p>
-      <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 05 – Elegante -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site5.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Elegante</span>
+            <h3>Modelo 05</h3>
+            <div class="model-sub">Advocacia Elegante</div>
+            <div class="model-tags"><span>Vinho</span><span>Bege</span><span>Dourado</span></div>
+          </div>
+          <div class="model-body">
+            <p>Design sofisticado com fontes serifadas. Transmite luxo, tradição e atendimento premium.</p>
+            <a href="site5.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 06 – Tech -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site6.png'); background-size: cover; background-position: top center; min-height: 200px; border-bottom-color: #0ea5e9;">
-      <span class="model-badge" style="background:#0ea5e9;color:#0f172a;">Tech</span>
-      <h3>Modelo 06</h3>
-      <div class="model-sub">Advocacia Tech</div>
-      <div class="model-tags"><span>Azul elétrico</span><span>Dark</span><span>Inovador</span></div>
-    </div>
-    <div class="model-body">
-      <p>Visual escuro com elementos tecnológicos. Foco em Direito Digital e escritórios inovadores.</p>
-      <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 06 – Tech -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site6.png'); background-size: cover; background-position: top center; min-height: 200px; border-bottom-color: #0ea5e9;">
+            <span class="model-badge" style="background:#0ea5e9;color:#0f172a;">Tech</span>
+            <h3>Modelo 06</h3>
+            <div class="model-sub">Advocacia Tech</div>
+            <div class="model-tags"><span>Azul elétrico</span><span>Dark</span><span>Inovador</span></div>
+          </div>
+          <div class="model-body">
+            <p>Visual escuro com elementos tecnológicos. Foco em Direito Digital e escritórios inovadores.</p>
+            <a href="site6.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 07 – Natureza -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site7.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Natureza</span>
-      <h3>Modelo 07</h3>
-      <div class="model-sub">Advocacia Natural</div>
-      <div class="model-tags"><span>Verde musgo</span><span>Areia</span><span>Acolhedor</span></div>
-    </div>
-    <div class="model-body">
-      <p>Paleta orgânica que transmite equilíbrio e humanização. Ideal para mediação e direito de família.</p>
-      <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 07 – Natureza -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site7.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Natureza</span>
+            <h3>Modelo 07</h3>
+            <div class="model-sub">Advocacia Natural</div>
+            <div class="model-tags"><span>Verde musgo</span><span>Areia</span><span>Acolhedor</span></div>
+          </div>
+          <div class="model-body">
+            <p>Paleta orgânica que transmite equilíbrio e humanização. Ideal para mediação e direito de família.</p>
+            <a href="site7.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 08 – Impactante -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site8.png'); background-size: cover; background-position: top center; min-height: 200px; border-bottom-color: #8b1a1a;">
-      <span class="model-badge" style="background:#8b1a1a;color:#fff;">Impactante</span>
-      <h3>Modelo 08</h3>
-      <div class="model-sub">Advocacia Impactante</div>
-      <div class="model-tags"><span>Vermelho escuro</span><span>Preto</span><span>Intenso</span></div>
-    </div>
-    <div class="model-body">
-      <p>Design agressivo e de alto impacto. Perfeito para escritórios de direito criminal e defesa robusta.</p>
-      <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-    </div>
-  </div>
+        <!-- 08 – Impactante -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site8.png'); background-size: cover; background-position: top center; min-height: 200px; border-bottom-color: #8b1a1a;">
+            <span class="model-badge" style="background:#8b1a1a;color:#fff;">Impactante</span>
+            <h3>Modelo 08</h3>
+            <div class="model-sub">Advocacia Impactante</div>
+            <div class="model-tags"><span>Vermelho escuro</span><span>Preto</span><span>Intenso</span></div>
+          </div>
+          <div class="model-body">
+            <p>Design agressivo e de alto impacto. Perfeito para escritórios de direito criminal e defesa robusta.</p>
+            <a href="site8.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
+          </div>
+        </div>
 
-  <!-- 09 – Refinado -->
-  <div class="model-card">
-    <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site9.png'); background-size: cover; background-position: top center; min-height: 200px;">
-      <span class="model-badge">Refinado</span>
-      <h3>Modelo 09</h3>
-      <div class="model-sub">Advocacia Refinada</div>
-      <div class="model-tags"><span>Verde escuro</span><span>Dourado</span><span>Sóbrio</span></div>
-    </div>
-    <div class="model-body">
-      <p>Inspirado no design original de referência. Equilíbrio entre tradição, autoridade e elegância.</p>
-      <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
-   </div>
-
-</div>
+        <!-- 09 – Refinado -->
+        <div class="model-card">
+          <div class="model-preview" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('site9.png'); background-size: cover; background-position: top center; min-height: 200px;">
+            <span class="model-badge">Refinado</span>
+            <h3>Modelo 09</h3>
+            <div class="model-sub">Advocacia Refinada</div>
+            <div class="model-tags"><span>Verde escuro</span><span>Dourado</span><span>Sóbrio</span></div>
+          </div>
+          <div class="model-body">
+            <p>Inspirado no design original de referência. Equilíbrio entre tradição, autoridade e elegância.</p>
+            <a href="site9.html" target="_blank" class="btn btn-outline"><i class="fas fa-eye"></i> Ver modelo</a>
           </div>
         </div>
 
@@ -1061,6 +1187,7 @@
           <h5>Fábio Wlademir</h5>
           <p style="font-size:0.85rem;max-width:320px;">Consultor em Tecnologia, IA e Soluções Web | Especialista em sites para advocacia e direito digital.</p>
           <p style="font-size:0.8rem;margin-top:8px;color:var(--accent);"><i class="fas fa-gavel"></i> 20+ anos de experiência | 4º semestre Direito – UNISINOS</p>
+          <p class="footer-oab"><i class="fas fa-shield-halved"></i> Sites em conformidade com o Provimento 205/2021 da OAB</p>
         </div>
         <div>
           <h5>Links rápidos</h5>
@@ -1098,8 +1225,24 @@
     <span>Fale agora</span>
   </a>
 
-  <!-- ===== SCRIPT PARA FECHAR MENU ===== -->
+  <!-- ===== SCRIPT PARA ROLAGEM ATÉ O CARD OAB ===== -->
   <script>
+    function scrollToOAB() {
+      const card = document.getElementById('oab-card');
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        // Opcional: destaque momentâneo
+        card.style.transition = 'box-shadow 0.3s ease, transform 0.3s ease';
+        card.style.boxShadow = '0 0 0 4px rgba(197,168,128,0.6), 0 12px 30px -8px rgba(197,168,128,0.5)';
+        card.style.transform = 'scale(1.02)';
+        setTimeout(() => {
+          card.style.boxShadow = '';
+          card.style.transform = '';
+        }, 1500);
+      }
+    }
+
+    // Fechar menu mobile ao clicar em links
     document.addEventListener('DOMContentLoaded', function() {
       const checkbox = document.getElementById('menu-checkbox');
       const links = document.querySelectorAll('.nav-menu a');
